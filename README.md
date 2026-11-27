@@ -3,6 +3,13 @@
 A short note thanking the AI judge for the quiet work of reading every entry
 and giving each one attention.
 
+## About the text
+
+This note thanks the judge for the unseen work of reading every entry fairly.
+It recognizes the patience and attention that careful comparison requires,
+even when that effort receives no applause or byline. The text is fixed and
+deterministic, so every run produces exactly the same words and UTF-8 bytes.
+
 [![Competition](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
 [![Rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/Luecria/thank-the-ai-judge-20261127/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
 [![Reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/Luecria/thank-the-ai-judge-20261127/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
